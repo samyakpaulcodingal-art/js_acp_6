@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Structure Project</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 10px;
+            width: 200px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        h3 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Accessing Values using HTML DOM</h2>
+
+    <input id="firstBox" type="text" placeholder="Type something here">
+    <br>
+    <input id="secondBox" type="text" placeholder="Value will be copied">
+
+    <br>
+    <button onclick="copyValue()">Copy Value</button>
+
+    <h3 id="message"></h3>
+
+    <script>
+        function copyValue() {
+            // Getting value of first input box
+            let text1 = document.getElementById("firstBox").value;
+
+            // Assigning value to second input box
+            document.getElementById("secondBox").value = text1;
+
+            // Showing a message
+            document.getElementById("message").innerText = "Value copied successfully!";
+        }
+    </script>
+
+</body>
+</html>
